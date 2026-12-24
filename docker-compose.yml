@@ -1,0 +1,10 @@
+services:
+  url-shortener:
+    build: .
+    ports:
+      - "8009:8009"
+    volumes:
+      - shortener-data:/app/data
+
+volumes:
+  shortener-data:
